@@ -1,0 +1,22 @@
+{
+  "name": "cleanmyaudio-wav-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js WAV pre-flight inspector for CleanMyAudio browser-local background noise removal.",
+  "type": "module",
+  "bin": {
+    "cleanmyaudio-check": "./bin/wav-check.mjs"
+  },
+  "scripts": {
+    "check": "node ./bin/wav-check.mjs"
+  },
+  "homepage": "https://cleanmyaudio.pro/",
+  "keywords": [
+    "background-noise-remover",
+    "audio-denoise",
+    "rnnoise",
+    "wav",
+    "voice-cleanup",
+    "audio-processing"
+  ],
+  "license": "MIT"
+}
