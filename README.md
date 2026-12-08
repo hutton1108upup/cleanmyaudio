@@ -16,6 +16,9 @@ This repository provides:
 | **Background Noise Remover** | All-in-one audio & video workspace with a built-in 10-second A/B waveform demo | [cleanmyaudio.pro](https://cleanmyaudio.pro/) |
 | **Denoise Audio Online** | Steady fan, air-conditioner, room tone & light preamp hiss (WAV, MP3, AAC M4A) | [cleanmyaudio.pro/denoise-audio/](https://cleanmyaudio.pro/denoise-audio/) |
 | **Clean Up Voice Recording** | Voice memos, two-speaker interviews & handheld phone recordings | [cleanmyaudio.pro/clean-up-voice-recording/](https://cleanmyaudio.pro/clean-up-voice-recording/) |
+| **Podcast Background Noise Remover** | Clean podcast intros, guest tracks & spoken clips without losing host warmth | [cleanmyaudio.pro/podcast-noise-remover/](https://cleanmyaudio.pro/podcast-noise-remover/) |
+| **Clean Dialogue Audio Online** | Gentle 50% wet/dry cleanup for voiceovers, dubbing & short-drama dialogue tracks | [cleanmyaudio.pro/clean-dialogue-audio/](https://cleanmyaudio.pro/clean-dialogue-audio/) |
+| **Clean Audio Before Transcription** | Local pre-transcription denoising before Whisper, auto-captions & SRT tools | [cleanmyaudio.pro/clean-audio-for-transcription/](https://cleanmyaudio.pro/clean-audio-for-transcription/) |
 | **Remove Static From Audio** | Separating steady hiss from clicks, crackle, clipping & 50/60 Hz hum | [cleanmyaudio.pro/remove-static-from-audio/](https://cleanmyaudio.pro/remove-static-from-audio/) |
 | **Reproducible Noise Examples** | Download & compare controlled Original vs. Processed WAV clips | [cleanmyaudio.pro/examples/](https://cleanmyaudio.pro/examples/) |
 | **All Audio & Video Tools** | Full tool directory with format and duration boundaries | [cleanmyaudio.pro/tools/](https://cleanmyaudio.pro/tools/) |
